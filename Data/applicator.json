@@ -1,0 +1,34 @@
+[
+  {
+    "Mã hồ sơ": "HS01",
+    "Họ và tên": "Nguyễn Văn A",
+    "Ngày duyệt hồ sơ": "01/02/0225",
+    "Nghề nghiệp 1": "Chuyên viên Marketing",
+    "Nghề nghiệp 2": "Nhân viên Kinh doanh",
+    "Diểm số": 85
+  },
+  {
+    "Mã hồ sơ": "HS02",
+    "Họ và tên": "Nguyễn Văn B",
+    "Ngày duyệt hồ sơ": "12/02/0225",
+    "Nghề nghiệp 1": "Chuyên viên Bán Hàng",
+    "Nghề nghiệp 2": "Nhân viên Kinh doanh",
+    "Diểm số": 98
+  },
+  {
+    "Mã hồ sơ": "HS10",
+    "Họ và tên": "Nguyễn Văn 9",
+    "Ngày duyệt hồ sơ": "01/02/0225",
+    "Nghề nghiệp 1": "Chuyên viên Marketing",
+    "Nghề nghiệp 2": "Nhân viên Kinh doanh",
+    "Diểm số": 85
+  },
+  {
+    "Mã hồ sơ": "HS02",
+    "Họ và tên": "Nguy Hà",
+    "Ngày duyệt hồ sơ": "12/02/0225",
+    "Nghề nghiệp 1": "Chuyên viên Bán Hàng",
+    "Nghề nghiệp 2": "Nhân viên Kinh doanh",
+    "Diểm số": 3
+  }
+]

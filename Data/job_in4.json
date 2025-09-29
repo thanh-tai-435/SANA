@@ -1,0 +1,17 @@
+[
+  {
+    "Job Name": "Business Analyst",
+    "Job Description": "Phân tích yêu cầu nghiệp vụ, viết tài liệu BRD/SRS, phối hợp giữa khách hàng và team phát triển.",
+    "Job Requirements": "Có kinh nghiệm BA 1-2 năm, tư duy logic, kỹ năng giao tiếp tốt, biết SQL là lợi thế."
+  },
+  {
+    "Job Name": "Project Manager",
+    "Job Description": "Quản lý tiến độ, phân bổ nguồn lực, điều phối team, báo cáo tình trạng dự án cho khách hàng.",
+    "Job Requirements": "Kinh nghiệm quản lý dự án phần mềm, sử dụng Agile/Scrum, kỹ năng lãnh đạo và giao tiếp mạnh."
+  },
+  {
+    "Job Name": "Marketing",
+    "Job Description": "Thành thạo Office, tư duy phân tích, lập kế hoạch chiến dịch marketing, triển khai và đo lường hiệu quả.",
+    "Job Requirements": "Có kiến thức Digital Marketing, SEO/SEM, kỹ năng viết content, phân tích dữ liệu marketing."
+  }
+]
